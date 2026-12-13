@@ -1,6 +1,7 @@
 // Pre-placed N-Queens solver (N <= 12):
 // Zero-table, zero-.rodata, constant-stack-frame Dual-Axis Exact-Center MRV + Bitmask CSP solver.
 //
+
 // Core techniques:
 //  1. Zero heap temporaries & zero .rodata tables: only uint8_t cols[12] (12 bytes) sits on the
 //     shadow stack; all board state (remRows, freeCols, d1, d2, d2r) stays in 32-bit WASM registers.
